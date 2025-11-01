@@ -1,0 +1,200 @@
+body {
+  background-image: url(../assets/bg.png);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: 50%;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8em 3em;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  width: 80px;
+}
+
+.logo-text {
+  width: 200px;
+  padding-top: 1em;
+}
+
+.nav a {
+  text-decoration: none;
+  padding-right: 1em;
+  font-size: 22px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.nav a:hover {
+  color: #3b3b3b;
+}
+
+.nav-side,
+.nav-side-icon {
+  display: none;
+}
+
+main {
+  width: 85%;
+  margin: 0 auto;
+  margin-top: 2em;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px #616161;
+}
+
+/* cintainer geral */
+.container-graficos {
+  display: grid;
+  grid-template-columns: repeat( 2, 1fr);
+  gap: 24px;
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 3em;
+}
+
+/* card grafico */
+.card-grafico {
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;         
+}
+
+.card-grafico h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16px;
+  text-align: center;
+  width: 100%;
+  line-height: 1.4;
+}
+
+/* canvas*/
+.grafico,
+.grafico-secundario {
+  display: block;
+  width: 90% !important;
+  max-width: 550px;
+  height: auto !important;
+  max-height: 320px;
+}
+
+/* Responsividade*/
+
+@media (max-width: 992px) {
+  .container-graficos {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 420px) {
+   .card-grafico h3{
+      font-size: 14px;
+    }
+
+    main{
+      width: 90%;
+    }
+
+    .container-graficos{
+      width:
+    }
+}
+
+
+/* Portrait mode todos e Landscape pequenos */
+@media (orientation: portrait), (max-width: 940px) and (orientation: landscape) {
+    body{
+        background-image: url(../assets/bg-portrait.PNG);
+        background-size: cover;
+        background-position: 50%;
+    }
+
+    header{
+        padding: 0.8em 1.5em;
+    }
+
+    .logo-img{
+        width: 50px;
+    }
+
+    .logo-text{
+        width: 150px;
+    }
+
+    .nav{
+        display: none;
+    }
+
+    /* side nav */
+
+    .nav-side, .nav-side-icon{
+        display: block;
+    }
+
+    .nav-side-icon{
+        font-size: 2em;
+        color: #1565C0;
+    }
+
+    .nav-side {
+    height: 100%;
+    width: 0; 
+    position: fixed;
+    z-index: 3; 
+    top: 0; 
+    right: 0;
+    background-color: #1565C0; 
+    overflow-x: hidden; 
+    padding-top: 60px; 
+    transition: 0.5s; 
+    }
+
+    .nav-side a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 600;
+    color: #fff;
+    display: block;
+    transition: 0.3s;
+    }
+
+    .nav-side a:hover {
+    cursor: pointer;
+    color: #3b3b3b;
+    }
+
+    .nav-side .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 2em;
+    }
+
+    /*--------------*/
+
+    .card-grafico h3{
+      font-size: 12px;
+    }
+
+}

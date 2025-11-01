@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu principal</title>
+    <link rel="stylesheet" type="text/css" href="../css/menu.css">
+    <script src="../js/menu.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo-container">
+            <img class="logo-img" src="../assets/gymflow-logo-img.PNG" />
+            <img class="logo-text" src="../assets/gymflow-logo-texto.PNG" />
+        </div>
+        <nav class="nav">
+            <a href="#">Início</a>
+            <a href="../paginas/estatisticas.html">Estatísticas</a>
+            <a href="../paginas/pagina-user.html">Meu perfil</a>
+        </nav>
+
+        <!-- Nav lateral-->
+        <nav id="navSide" class="nav-side">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+            <a href="#">Início</a>
+            <a href="../paginas/estatisticas.html">Estatísticas</a>
+            <a href="../paginas/user-page.html">Meu perfil</a>
+        </nav>
+        <span class="nav-side-icon" onclick="openNav()"><i class="fa-solid fa-bars"></i></span>
+    </header>
+
+    <div class="logo">
+        <div>
+            <div class="organize-treinos">Organize seus treinos,</div>
+            <h4>acompanhe sua evolução diariamente!</h4>
+        </div>
+        <br>
+        <div></div> <button class="topo">Mostre Minha Evolução</button>
+        <br>
+        <button class="topo">Melhore seu desempenho</button>
+        <br>
+        <button class="topo">Cadastre suas informações</button>
+        <br>
+    </div>
+    <img class="logo-img-grande" src="../assets/logo.png">
+    </div>
+
+    <div class="quadro-de-imagens">
+
+        <div class="titulo-carrosel">
+            <h2>Eleve seus treinos para outro nível<br>
+                com organização e praticidade</h2>
+
+            <h1>Não apenas mais um aplicativo para guardar suas informações <br>
+                Transforme-as em resultado e praticidade npara a vida</h1>
+            <br>
+            <br>
+            <br>
+            <button class="topo">Saiba mais</button>
+        </div>
+        <div class="carrosel">
+
+            <div class="slides">
+                <div class="slide"><img src="..\assets\academia1.jpg" alt="Imagem 1"></div>
+                <div class="slide"><img src="..\assets\academia2.jpg" alt="Imagem 2"></div>
+                <div class="slide"><img src="..\assets\academia3.jpg" alt="Imagem 13"></div>
+            </div>
+            <div class="indicators">
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="criar-e-editar-ficha">
+        <div class="organize-treinos">Crie sua ficha</div>
+        <div>
+            <h4>da forma que quiser</h4>
+        </div>
+        <div>
+            <button class="invisivel" id="openModalBtn"></button>
+
+            <div class="modal" id="textModal">
+
+                <div class="modal-content">
+                    <span class="close" id="closeModal">&times;</span>
+
+                    <div id="treinos"></div>
+
+                    <button class="add-treino-btn" onclick="criarTreino()">+ Criar Novo Treino</button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="separacao-fichas">
+
+        <div class="treinos">
+            <div class="fichas" id="treino1"></div>
+            <div id="listaTreinos1"></div>
+        </div>
+
+        <div class="treinos">
+            <div class="fichas" id="treino2"></div>
+            <div id="listaTreinos2"></div>
+        </div>
+
+        <div class="treinos">
+            <div class="fichas" id="treino3"></div>
+            <div id="listaTreinos3"></div>
+        </div>
+    </div>
+
+</body>
